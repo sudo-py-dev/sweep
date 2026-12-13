@@ -1,0 +1,8 @@
+[package]
+name = "sweep-core"
+version = "0.1.0"
+edition = "2021"
+description = "Pluggable per-source provider layer for Sweep"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }

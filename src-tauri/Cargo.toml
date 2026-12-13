@@ -1,0 +1,16 @@
+[package]
+name = "sweep"
+version = "0.1.0"
+edition = "2021"
+description = "Sweep - a simple, powerful Linux app manager"
+
+[workspace]
+members = ["core"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+sweep-core = { path = "core" }
